@@ -1,12 +1,12 @@
 {
   "ID": "83FB179164F748C5A42826A4A97E8649",
   "ActionKeyword": "vpn",
-  "Name": "OpenVPN Profiles",
+  "Name": "OpenVPN",
   "Description": "Liste les profils .ovpn et lance la connexion OpenVPN / Lists .ovpn profiles and starts the OpenVPN connection",
   "Author": "JulianosDeLaMancha",
-  "Version": "1.0.0",
+  "Version": "1.0.1",
   "Language": "python",
-  "Website": "https://github.com/JulianosDeLaMancha/Flow.Launcher.Plugin.OpenVPNProfiles",
+  "Website": "https://github.com/JulianosDeLaMancha/Flow.Launcher.Plugin.OpenVPN",
   "IcoPath": "assets\\icon.png",
   "ExecuteFileName": "main.py"
 }

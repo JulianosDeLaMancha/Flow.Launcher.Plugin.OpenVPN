@@ -19,6 +19,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           version="$(jq -r .Version plugin.json)"
-          zip="Flow.Launcher.Plugin.OpenVPNProfiles.zip"
+          zip="Flow.Launcher.Plugin.OpenVPN.zip"
           git archive --format=zip -o "$zip" HEAD plugin.json main.py assets README.md
           gh release create "v$version" "$zip" --target "$GITHUB_SHA" --generate-notes
