@@ -1,6 +1,6 @@
 # OpenVPN — Flow Launcher plugin
 
-A [Flow Launcher](https://www.flowlauncher.com/) plugin for Windows that lists your OpenVPN profiles (`.ovpn`) and starts a connection in two keystrokes. It can also disconnect, reconnect, or pause the VPN.
+A [Flow Launcher](https://www.flowlauncher.com/) plugin for Windows that controls OpenVPN from the keyboard: connect, disconnect, reconnect, or pause the VPN. It uses the OpenVPN profiles (`.ovpn`) already saved on your computer.
 
 The plugin only uses the Python standard library: there is nothing to install with `pip`.
 
