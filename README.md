@@ -56,6 +56,12 @@ The plugin picks one of two modes:
 
 Disconnecting follows the mode of the last connection: `disconnect_all` for OpenVPN GUI, or stopping the `openvpn.exe` process (with a UAC prompt) in console mode.
 
+### Screenshots
+
+<img width="676" height="202" alt="image" src="https://github.com/user-attachments/assets/6ae8006c-c948-4b87-845c-d3b887a8fb28" />
+
+More soon
+
 ## Configuration
 
 The configuration file is optional. It lives in:
