@@ -1,0 +1,12 @@
+{
+  "ID": "83FB179164F748C5A42826A4A97E8649",
+  "ActionKeyword": "vpn",
+  "Name": "OpenVPN Profiles",
+  "Description": "Liste les profils .ovpn et lance la connexion OpenVPN / Lists .ovpn profiles and starts the OpenVPN connection",
+  "Author": "local",
+  "Version": "1.1.0",
+  "Language": "python",
+  "Website": "https://github.com/Flow-Launcher/Flow.Launcher",
+  "IcoPath": "assets\\icon.png",
+  "ExecuteFileName": "main.py"
+}
