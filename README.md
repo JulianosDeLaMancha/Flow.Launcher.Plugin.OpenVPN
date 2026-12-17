@@ -1,4 +1,4 @@
-# OpenVPN Profiles — Flow Launcher plugin
+# OpenVPN — Flow Launcher plugin
 
 A [Flow Launcher](https://www.flowlauncher.com/) plugin for Windows that lists your OpenVPN profiles (`.ovpn`) and starts a connection in two keystrokes. It can also disconnect, reconnect, or pause the VPN.
 
@@ -15,7 +15,7 @@ The plugin only uses the Python standard library: there is nothing to install wi
 ## Installation
 
 1. Copy the plugin folder into Flow Launcher's plugins folder:
-   `%APPDATA%\FlowLauncher\Plugins\OpenVPN-Profiles`
+   `%APPDATA%\FlowLauncher\Plugins\OpenVPN`
 2. Restart Flow Launcher (or run `Reload Plugin Data`).
 
 The folder must contain `plugin.json`, `main.py` and `assets/icon.png`.
